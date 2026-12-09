@@ -1,0 +1,8 @@
+**/node_modules/
+frontend/dist/
+backend/dist-admin/
+backend/data/
+**/.env
+work/
+backups/
+generated_images/

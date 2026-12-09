@@ -1,0 +1,31 @@
+{
+  "name": "la-beauty-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=.env src/server.js",
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "test": "node --test",
+    "backup": "node --env-file-if-exists=.env src/database/maintenance.js backup",
+    "restore": "node --env-file-if-exists=.env src/database/maintenance.js restore"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "multer": "^2.0.2",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@fontsource/be-vietnam-pro": "^5.2.6",
+    "@tailwindcss/vite": "^4.1.18",
+    "@vitejs/plugin-react": "^5.1.2",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwindcss": "^4.1.18",
+    "vite": "^7.3.1"
+  }
+}

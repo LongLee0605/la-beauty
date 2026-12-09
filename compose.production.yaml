@@ -1,0 +1,9 @@
+services:
+  backend:
+    environment:
+      DEMO_MODE: "false"
+      SEED_DEMO: "false"
+      COOKIE_SECURE: "true"
+      TRUST_PROXY_HOPS: 2
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Set ADMIN_PASSWORD}
+      SESSION_SECRET: ${SESSION_SECRET:?Set SESSION_SECRET}
